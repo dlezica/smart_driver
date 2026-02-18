@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ['Space Grotesk', 'sans-serif'],
-        body: ['Inter', 'sans-serif'],
+        display: ["Space Grotesk", "sans-serif"],
+        body: ["Inter", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -64,10 +64,17 @@ export default {
           foreground: "hsl(var(--danger-foreground))",
         },
         score: {
-          excellent: "hsl(var(--score-excellent))",
-          good: "hsl(var(--score-good))",
-          fair: "hsl(var(--score-fair))",
-          poor: "hsl(var(--score-poor))",
+          elite: "hsl(var(--score-elite))",
+          "muy-bueno": "hsl(var(--score-muy-bueno))",
+          bueno: "hsl(var(--score-bueno))",
+          malo: "hsl(var(--score-malo))",
+          "muy-malo": "hsl(var(--score-muy-malo))",
+        },
+        level: {
+          bronce: "hsl(var(--level-bronce))",
+          plata: "hsl(var(--level-plata))",
+          oro: "hsl(var(--level-oro))",
+          elite: "hsl(var(--level-elite))",
         },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
@@ -87,25 +94,32 @@ export default {
       },
       keyframes: {
         "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
         },
         "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
+        },
+        "fade-in": {
+          "0%": { opacity: "0", transform: "translateY(10px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
+        "pulse-glow": {
+          "0%, 100%": { opacity: "1" },
+          "50%": { opacity: "0.6" },
+        },
+        "count-up": {
+          "0%": { opacity: "0", transform: "translateY(20px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "fade-in": "fade-in 0.5s ease-out forwards",
+        "pulse-glow": "pulse-glow 2s ease-in-out infinite",
+        "count-up": "count-up 0.6s ease-out forwards",
       },
     },
   },
